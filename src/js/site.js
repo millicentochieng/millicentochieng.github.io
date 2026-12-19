@@ -17,7 +17,7 @@ const SOCIAL = {
   scholar: "https://scholar.google.com/citations?user=cjJQnDIAAAAJ&hl=en",
   github: "https://github.com/millicentochieng",
   linkedin: "https://www.linkedin.com/in/millicent-ochieng-b8061a14b/",
-  cv: "../assets/cv.pdf",
+  cv: "../assets/cv.pdf?v=4",
 };
 
 const ICON = {

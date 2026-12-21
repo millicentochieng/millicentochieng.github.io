@@ -2,3 +2,5 @@ node_modules/
 preview/
 .DS_Store
 originals/
+history.md
+/sessions/

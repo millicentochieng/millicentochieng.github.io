@@ -17,7 +17,7 @@ const SOCIAL = {
   scholar: "https://scholar.google.com/citations?user=cjJQnDIAAAAJ&hl=en",
   github: "https://github.com/millicentochieng",
   linkedin: "https://www.linkedin.com/in/millicent-ochieng-b8061a14b/",
-  cv: "../assets/cv.pdf?v=4",
+  cv: "../assets/cv.pdf?v=5",
 };
 
 const ICON = {
@@ -78,7 +78,7 @@ function renderFooter() {
   return `
   <footer class="footer footer--min">
     <div class="wrap copyright">
-      <span>&copy; 2021&ndash;present Millicent Ochieng.</span>
+      <span>&copy; 2021&ndash;present Millicent Ochieng. All rights reserved.</span>
       <span class="footer-social">${links}</span>
     </div>
   </footer>`;

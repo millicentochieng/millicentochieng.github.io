@@ -1,6 +1,29 @@
 [
  {
   "year": 2026,
+  "date": "Oct 2026",
+  "venue": "arXiv",
+  "periodical": "arXiv preprint",
+  "title": "Latent Core Tokenizer: Compress, but Meaningfully",
+  "authors": [
+   "F. D. M. A. Ali",
+   "M. Ochieng",
+   "O. Ekwejunor-Etchie",
+   "A. Famoti",
+   "J. O'Neill",
+   "D. Paul"
+  ],
+  "url": "https://arxiv.org/abs/2610.12376",
+  "links": [
+   {
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2610.12376"
+   }
+  ],
+  "award": ""
+ },
+ {
+  "year": 2026,
   "date": "Aug 2026",
   "venue": "EMNLP",
   "periodical": "EMNLP 2026",
